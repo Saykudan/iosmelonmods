@@ -7797,5 +7797,106 @@
     "tagOrder": 12,
     "description": "All rights of this mod belong to their respective owners. If you enjoy using our apps, kindly take a moment to rate them. Your feedback is highly appreciated and helps us improve our applications.",
     "image": "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/animals/rick_astley_duck/rick_astley_duck.jpg"
+  },
+  {
+    "id": 1034,
+    "fileTypes": "Israeli pack",
+    "author": "yolo",
+    "resources": [
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/weapons/israeli_pack/uzi_2.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/weapons/israeli_pack/uzi_1.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/weapons/israeli_pack/imi_galil.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/weapons/israeli_pack/imi_negev.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/weapons/israeli_pack/desert_eagle.melmod"
+    ],
+    "tag": "Weapons",
+    "tagOrder": 4,
+    "description": "All rights of this mod belong to their respective owners. If you enjoy using our apps, kindly take a moment to rate them. Your feedback is highly appreciated and helps us improve our applications.",
+    "image": "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/weapons/israeli_pack/israeli_pack.jpg"
+  },
+  {
+    "id": 1035,
+    "fileTypes": "US Army of the 2000s - \"Army of Freedom\"",
+    "author": "yolo",
+    "resources": [
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/berreta_m9_desert.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/berreta_m9.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/m4_carbine_modded.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/m4_carbine.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/m16a4.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/molle_ii_backpack_.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/dnv.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/us_soldier3.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/us_soldier4.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/us_soldier5.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/us_soldier6.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/us_soldier7.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/usa_arm_patch1.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/usa_helmet_patch1.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/us_soldier1.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/us_soldier2.melmod"
+    ],
+    "tag": "Military",
+    "tagOrder": 8,
+    "description": "All rights of this mod belong to their respective owners. If you enjoy using our apps, kindly take a moment to rate them. Your feedback is highly appreciated and helps us improve our applications.",
+    "image": "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/military/us_army_of_the_2000s_-__army_of_freedom_/us_army_of_the_2000s_-__army_of_freedom_.jpg"
+  },
+  {
+    "id": 1036,
+    "fileTypes": "ultrakill minos prime",
+    "author": "сигма могг могг",
+    "resources": [
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/games/ultrakill_minos_prime/minos-prime.melmod"
+    ],
+    "tag": "GAMES",
+    "tagOrder": 5,
+    "description": "All rights of this mod belong to their respective owners. If you enjoy using our apps, kindly take a moment to rate them. Your feedback is highly appreciated and helps us improve our applications.",
+    "image": "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/games/ultrakill_minos_prime/ultrakill_minos_prime.jpg"
+  },
+  {
+    "id": 1037,
+    "fileTypes": "Bleach Espada",
+    "author": "splksd",
+    "resources": [
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/anime/bleach_espada/аорониеро.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/anime/bleach_espada/бараган.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/anime/bleach_espada/гримджоу.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/anime/bleach_espada/заэльопоро_.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/anime/bleach_espada/зомари.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/anime/bleach_espada/койот_старк.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/anime/bleach_espada/нойтора.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/anime/bleach_espada/улькиора.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/anime/bleach_espada/харибэлл.melmod"
+    ],
+    "tag": "Anime",
+    "tagOrder": 3,
+    "description": "All rights of this mod belong to their respective owners. If you enjoy using our apps, kindly take a moment to rate them. Your feedback is highly appreciated and helps us improve our applications.",
+    "image": "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/anime/bleach_espada/bleach_espada.jpg"
+  },
+  {
+    "id": 1038,
+    "fileTypes": "Pacific Rim – GIPSY DANGER",
+    "author": "fikistr_lalka",
+    "resources": [
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_arm_1.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_arm_2.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_arm_3.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_arm_4.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_body_1.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_body_2.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_body_3.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_head.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_leg_1.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_leg_2.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_leg_3.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_mod_.melsave",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_plasma_.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_plasma1.melmod",
+      "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/gipsy_danger_sword.melmod"
+    ],
+    "tag": "Superheroes",
+    "tagOrder": 2,
+    "description": "All rights of this mod belong to their respective owners. If you enjoy using our apps, kindly take a moment to rate them. Your feedback is highly appreciated and helps us improve our applications.",
+    "image": "https://raw.githubusercontent.com/Saykudan/iosmelonmods/refs/heads/main/superheroes/pacific_rim___gipsy_danger/pacific_rim___gipsy_danger.jpg"
   }
 ]
