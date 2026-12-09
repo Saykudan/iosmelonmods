@@ -6,14 +6,14 @@
     {
       "id": 9,
       "title": "☀️ Summer Giveaway Contest 2026! 🍉",
-      "description": "Summer is here and so is our biggest giveaway yet! To celebrate the huge new update — hundreds of new mods, a redesigned News section, a smoother editor, and tons of fixes — we're giving away yearly and monthly subscriptions!",
-      "buttonType": 1,
+      "description": "Summer is here and so is our biggest giveaway yet! To celebrate the huge new update, with hundreds of new mods, a redesigned News section, a smoother editor and tons of fixes, we're giving away yearly and monthly subscriptions!",
+      "buttonType": 0,
       "showDetails": false,
       "date": "2026-08-01",
       "paragraphs": [
         {
           "subTitle": "A Huge Thank You",
-          "content": "This community keeps growing thanks to you. We've spent the last months rebuilding big parts of the app — more mods than ever, faster loading, multi-file mod submissions, and a fresh look. This contest is our way of saying thanks!"
+          "content": "This community keeps growing thanks to you. We've spent the last months rebuilding big parts of the app: more mods than ever, faster loading, multi-file mod submissions and a fresh look. This contest is our way of saying thanks!"
         },
         {
           "subTitle": "How to Enter",
@@ -29,7 +29,7 @@
         },
         {
           "subTitle": "Step 3",
-          "content": "Share your feedback with us! Tell us what features you'd like to see, what mods you enjoy most, or any suggestions for improvement. You can reach us through Contact Us in the app's Settings, or share your thoughts in an App Store review — whichever you prefer. Don't forget to include your nickname so we can identify you!"
+          "content": "Share your feedback with us! Tell us what features you'd like to see, which mods you enjoy most, or any ideas to make the app better. Send it from Send Feedback or Contact Us in the app's Settings, and don't forget to include your nickname so we can find you!"
         },
         {
           "subTitle": "Contest Period",
@@ -38,6 +38,10 @@
         {
           "subTitle": "Winner Announcement",
           "content": "Winners will be announced in the app on September 18th, 2026. Good luck to everyone, and enjoy your summer!"
+        },
+        {
+          "subTitle": "Good to Know",
+          "content": "No purchase, rating or review is needed to take part. Apple is not a sponsor of this contest and is not involved in it in any way."
         }
       ]
     },
@@ -63,7 +67,7 @@
         },
         {
           "subTitle": "How to Claim Your Prize",
-          "content": "If your name is on the list, tap the button below and follow the instructions to claim your prize. Once you've submitted your Prize Winning Confirmation, keep an eye on your email inbox for further details. P.S. If you didn't win this time, don't worry — another contest is coming very soon!"
+          "content": "If your name is on the list, tap the button below and follow the instructions to claim your prize. Once you've submitted your Prize Winning Confirmation, keep an eye on your email inbox for further details. P.S. If you didn't win this time, don't worry: another contest is coming very soon!"
         }
       ]
     },
@@ -71,7 +75,7 @@
       "id": 7,
       "title": "🎄 Christmas Special Giveaway Contest! 🎁",
       "description": "We're back and better than ever! We sincerely apologize for not being active lately. Melon Mods is now fully operational with exciting new features, and we're celebrating with a special Christmas Giveaway!",
-      "buttonType": 1,
+      "buttonType": 0,
       "showDetails": false,
       "date": "2025-12-18",
       "paragraphs": [
@@ -93,7 +97,7 @@
         },
         {
           "subTitle": "Step 3",
-          "content": "Share your feedback with us! Tell us what features you'd like to see, what mods you enjoy most, or any suggestions for improvement. You can reach us through the app's feedback section or social media. Don't forget to include your nickname so we can identify you!"
+          "content": "Share your feedback with us! Tell us what features you'd like to see, which mods you enjoy most, or any ideas to make the app better. Send it from Send Feedback or Contact Us in the app's Settings, and don't forget to include your nickname so we can find you!"
         },
         {
           "subTitle": "Contest Period",
@@ -102,13 +106,17 @@
         {
           "subTitle": "Winner Announcement",
           "content": "Winners will be announced in the app on January 21st, 2026. Good luck to everyone, and happy holidays!"
+        },
+        {
+          "subTitle": "Good to Know",
+          "content": "No purchase, rating or review is needed to take part. Apple is not a sponsor of this contest and is not involved in it in any way."
         }
       ]
     },
     {
       "id": 6,
       "title": "Second Giveaway Contest Winners Announcement",
-      "description": "We're thrilled to announce the winners of our Second Giveaway Contest! We sincerely apologize for the delay due to our developer's sickness and the strict Apple review. A big thank you to everyone who participated, and congratulations to all the winners!",
+      "description": "We're thrilled to announce the winners of our Second Giveaway Contest! We sincerely apologize for the delay in sharing the results. A big thank you to everyone who participated, and congratulations to all the winners!",
       "buttonType": 2,
       "showDetails": false,
       "date": "2024-12-01",
@@ -123,7 +131,7 @@
         },
         {
           "subTitle": "How to Claim Your Prize",
-          "content": "If your name is on the list, tap the button below and follow the instructions to claim your prize. Once you've submitted your Prize Winning Confirmation, keep an eye on your email inbox for further details. P.S. If you didn't win this time, don't worry—more contests and exciting opportunities are just around the corner!"
+          "content": "If your name is on the list, tap the button below and follow the instructions to claim your prize. Once you've submitted your Prize Winning Confirmation, keep an eye on your email inbox for further details. P.S. If you didn't win this time, don't worry: more contests and exciting opportunities are just around the corner!"
         }
       ]
     },
@@ -131,7 +139,7 @@
       "id": 5,
       "title": "Second Giveaway Contest Announcement",
       "description": "Hello everyone! Thank you for continuously using our Melon Mods application. We truly appreciate each one of you and are thrilled to launch our second Giveaway contest.",
-      "buttonType": 1,
+      "buttonType": 0,
       "showDetails": false,
       "date": "2024-10-27",
       "paragraphs": [
@@ -149,7 +157,7 @@
         },
         {
           "subTitle": "Step 3",
-          "content": "Leave a review on the App Store and share your feedback. Let us know what you like, what you don't like, and what new features you'd like to see. Don't forget to include your nickname!"
+          "content": "Share your feedback with us! Tell us what features you'd like to see, which mods you enjoy most, or any ideas to make the app better. Send it from Send Feedback or Contact Us in the app's Settings, and don't forget to include your nickname so we can find you!"
         },
         {
           "subTitle": "Contest Period",
@@ -158,6 +166,10 @@
         {
           "subTitle": "Winner Announcement",
           "content": "Winners will be announced in the app on December 1st."
+        },
+        {
+          "subTitle": "Good to Know",
+          "content": "No purchase, rating or review is needed to take part. Apple is not a sponsor of this contest and is not involved in it in any way."
         }
       ]
     },
@@ -165,7 +177,7 @@
       "id": 4,
       "title": "🎉 We're Back! New Mods and Giveaways Await! 🎉",
       "description": "We're thrilled to announce that Melon Mods is back and better than ever! After working through some challenges, we're excited to bring the app back to life with new mods, features, and a special giveaway just for you!",
-      "buttonType": 1,
+      "buttonType": 0,
       "showDetails": false,
       "date": "2024-10-22",
       "paragraphs": [
@@ -219,7 +231,7 @@
       "id": 1,
       "title": "Summer Giveaway Started",
       "description": "Hello everyone! Thank you for continuously using our Melon Mods application. We truly appreciate each one of you and are thrilled to launch our first Giveaway contest.",
-      "buttonType": 1,
+      "buttonType": 0,
       "showDetails": false,
       "date": "2024-07-20",
       "paragraphs": [
@@ -237,7 +249,7 @@
         },
         {
           "subTitle": "Step 3",
-          "content": "If you enjoy our community, please share your feedback on the App Store. Let us know what you like, what you don't, and any new features or modifications you'd like to see in future updates. Don't forget to include your nickname!"
+          "content": "Share your feedback with us! Tell us what features you'd like to see, which mods you enjoy most, or any ideas to make the app better. Send it from Send Feedback or Contact Us in the app's Settings, and don't forget to include your nickname so we can find you!"
         },
         {
           "subTitle": "Draw Date",
@@ -246,6 +258,10 @@
         {
           "subTitle": "Winner Announcement",
           "content": "Winners will be announced in the app on August 23rd."
+        },
+        {
+          "subTitle": "Good to Know",
+          "content": "No purchase, rating or review is needed to take part. Apple is not a sponsor of this contest and is not involved in it in any way."
         }
       ]
     }
