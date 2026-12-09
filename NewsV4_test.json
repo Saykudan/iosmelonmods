@@ -6,7 +6,7 @@
     {
       "id": 10,
       "title": "🧪 Internal Test: News Feed V4",
-      "description": "This post only appears in test builds that read NewsV4_test.json. App Store users read NewsV3.json and never see it.",
+      "description": "This post only appears in test builds that read NewsV4_test.json. App Store users read NewsV4.json (older app versions read NewsV3.json) and never see it.",
       "buttonType": 2,
       "showDetails": false,
       "date": "2026-12-09",
