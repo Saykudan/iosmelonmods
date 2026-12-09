@@ -9,6 +9,8 @@
       "description": "Test the contest entry. Tap Enter Contest (Test) below, send the entry email, then claim from the Internal Test post with the same nickname.",
       "buttonType": 3,
       "contestId": "test-2026-12",
+      "prize": "1 yearly + 5 monthly subscriptions",
+      "drawDate": "2026-12-31",
       "showDetails": false,
       "date": "2026-12-09",
       "paragraphs": [
