@@ -1,8 +1,27 @@
 {
-  "selectedIdToShow": 10,
+  "selectedIdToShow": 11,
   "showBanner": true,
   "showSelectedNews": true,
   "newsItems": [
+    {
+      "id": 11,
+      "title": "🧪 Test Contest: Enter",
+      "description": "Test the contest entry. Tap Enter Contest (Test) below, send the entry email, then claim from the Internal Test post with the same nickname.",
+      "buttonType": 3,
+      "contestId": "test-2026-12",
+      "showDetails": false,
+      "date": "2026-12-09",
+      "paragraphs": [
+        {
+          "subTitle": "How It Works",
+          "content": "Your phone saves one entry code for this contest (MELON- plus 6 characters) and puts it in the entry email. The winner claim then sends the same contest id and code, so we can match the two emails."
+        },
+        {
+          "subTitle": "Good to Know",
+          "content": "No purchase, rating or review is needed to take part. Apple is not a sponsor of this contest and is not involved in it in any way."
+        }
+      ]
+    },
     {
       "id": 10,
       "title": "🧪 Internal Test: News Feed V4",
