@@ -1,8 +1,38 @@
 {
-  "selectedIdToShow": 9,
+  "selectedIdToShow": 12,
   "showBanner": false,
-  "showSelectedNews": false,
+  "showSelectedNews": true,
   "newsItems": [
+    {
+      "id": 12,
+      "title": "🛠️ We're Sorry: Fixed in the Next Release!",
+      "description": "Some of you had trouble downloading and installing mods, and we're really sorry. These problems will be fixed in the next release, coming soon.",
+      "buttonType": 0,
+      "showDetails": false,
+      "date": "2026-12-12",
+      "paragraphs": [
+        {
+          "subTitle": "We're Sorry",
+          "content": "Lately, some players saw downloads fail or stop halfway, mods that wouldn't install in the game, and links that no longer worked. That's not the experience you deserve, and we're sorry for the trouble it caused."
+        },
+        {
+          "subTitle": "Already Fixed",
+          "content": "We checked every mod link in the app and repaired the broken ones. If a mod wouldn't download because of a broken link, please try it again."
+        },
+        {
+          "subTitle": "Fixed in the Next Release",
+          "content": "Downloads will be much more reliable: if one gets interrupted, trying again keeps the files you already have, and you can cancel at any time. Importing into the game will be smoother, saving in the Mod Editor will be safer, and you'll get a redesigned welcome tour, a new app icon and bigger layouts for iPad."
+        },
+        {
+          "subTitle": "Coming Soon",
+          "content": "The next release will be available soon on the App Store. Turn on automatic updates to get it as soon as it's out. If a mod still gives you trouble, tap Contact Us in Settings and tell us its name. We read every message!"
+        },
+        {
+          "subTitle": "Thank You",
+          "content": "Your reports helped us find and fix these problems. Thank you for your patience and for being part of the Melon Mods community! ❤️"
+        }
+      ]
+    },
     {
       "id": 9,
       "title": "☀️ Summer Giveaway Contest 2026! 🍉",
