@@ -1,12 +1,54 @@
 {
-  "selectedIdToShow": 12,
+  "selectedIdToShow": 13,
   "showBanner": false,
   "showSelectedNews": true,
   "newsItems": [
     {
+      "id": 13,
+      "title": "🎄 Christmas Giveaway 2026! 🎁",
+      "description": "To celebrate our biggest update yet, we're giving away Premium subscriptions this Christmas! Entering is free and takes one minute.",
+      "buttonType": 0,
+      "showDetails": false,
+      "date": "2026-12-17",
+      "paragraphs": [
+        {
+          "subTitle": "The Prizes",
+          "content": "1 yearly and 5 monthly Premium subscriptions."
+        },
+        {
+          "subTitle": "How to Enter",
+          "content": "Follow these simple steps for a chance to win."
+        },
+        {
+          "subTitle": "Step 1",
+          "content": "Make sure you have the latest version of Melon Mods, 2.1.0. You can check your version in Settings."
+        },
+        {
+          "subTitle": "Step 2",
+          "content": "Turn on notifications in Settings so you don't miss the winners announcement."
+        },
+        {
+          "subTitle": "Step 3",
+          "content": "Share your feedback with us! Tell us your ideas, a bug you found, or a mod you'd love to see. Send it from Send Feedback or Contact Us in Settings, and include your nickname so we can find you."
+        },
+        {
+          "subTitle": "Contest Period",
+          "content": "The Christmas contest runs from December 17th, 2026 to January 17th, 2027."
+        },
+        {
+          "subTitle": "Winner Announcement",
+          "content": "Winners will be announced here in the news on January 20th, 2027. Good luck to everyone, and happy holidays! 🎄"
+        },
+        {
+          "subTitle": "Good to Know",
+          "content": "One message is all you need: everyone gets one entry, however many messages they send."
+        }
+      ]
+    },
+    {
       "id": 12,
       "title": "🛠️ We're Sorry: Downloads Are Fixed!",
-      "description": "Some of you had trouble downloading and installing mods, and we're really sorry. The new update fixes these problems, so please update Melon Mods to the latest version.",
+      "description": "Some of you had trouble downloading and installing mods, and we're really sorry. This update fixes these problems. Thank you for your patience!",
       "buttonType": 0,
       "showDetails": false,
       "date": "2026-12-12",
@@ -17,15 +59,15 @@
         },
         {
           "subTitle": "What We Fixed",
-          "content": "Downloads are much more reliable now. If one gets interrupted, trying again picks up where it left off, and you can cancel a download at any time. Broken mod links have been repaired, importing into the game is smoother, and if a mod's file is no longer available, the app now tells you clearly."
+          "content": "Downloads are much more reliable now. Broken mod links have been repaired, importing into the game is smoother, and if a mod's file is no longer available, the app now tells you clearly."
         },
         {
           "subTitle": "Also New in This Update",
           "content": "New mods to explore, a redesigned welcome tour, a new app icon, safer saving in the Mod Editor, and bigger layouts for iPad, with two or three mods per row in landscape."
         },
         {
-          "subTitle": "Please Update",
-          "content": "Get the latest version of Melon Mods from the App Store to get all these fixes. If a mod still gives you trouble, report it from its page or tap Contact Us in Settings. We read every message!"
+          "subTitle": "Still Having Trouble?",
+          "content": "If a mod still gives you trouble, report it from its page or tap Contact Us in Settings. We read every message!"
         },
         {
           "subTitle": "Thank You",
