@@ -5,27 +5,51 @@
   "newsItems": [
     {
       "id": 12,
-      "title": "🛠️ We're Sorry: Fixed in the Next Update!",
-      "description": "Some of you had trouble downloading and installing mods, and we're really sorry. These problems will be fixed in the next update, coming soon.",
+      "title": "🛠️ Update Available: Downloads Fixed and More!",
+      "description": "A new version of Melon Mods is on the App Store! Among many other improvements, it fixes the download and install problems some of you had, and we're really sorry for the trouble. Please update now.",
       "buttonType": 0,
       "showDetails": false,
-      "date": "2026-12-12",
+      "date": "2026-12-17",
       "paragraphs": [
         {
           "subTitle": "We're Sorry",
           "content": "Lately, some players saw downloads fail or stop halfway, mods that wouldn't install in the game, and links that no longer worked. That's not the experience you deserve, and we're sorry for the trouble it caused."
         },
         {
-          "subTitle": "Already Fixed",
-          "content": "We checked every mod link in the app and repaired the broken ones. If a mod wouldn't download because of a broken link, please try it again."
+          "subTitle": "✅ Reliable Downloads",
+          "content": "Downloads work much better, and broken mod links have been repaired."
         },
         {
-          "subTitle": "Fixed in the Next Update",
-          "content": "Downloads will be much more reliable: if one gets interrupted, trying again keeps the files you already have, and you can cancel at any time. Importing into the game will be smoother, saving in the Mod Editor will be safer, and you'll get a redesigned welcome tour, a new app icon and bigger layouts for iPad."
+          "subTitle": "✅ Smoother Importing",
+          "content": "Mods go into the game more smoothly, and the app tells you clearly when a file is no longer available."
         },
         {
-          "subTitle": "Coming Soon",
-          "content": "The next update will be available soon on the App Store. Turn on automatic updates to get it as soon as it's out. If a mod still gives you trouble, tap Contact Us in Settings and tell us its name. We read every message!"
+          "subTitle": "✅ Fixes",
+          "content": "Favorites, daily bonuses and subscription restores work as they should."
+        },
+        {
+          "subTitle": "✅ Better Mod Editor",
+          "content": "Safer saving, so your edits are kept."
+        },
+        {
+          "subTitle": "✅ New Look",
+          "content": "A redesigned welcome tour, a new app icon, and refreshed Settings and Bonuses screens."
+        },
+        {
+          "subTitle": "✅ iPad and iPhone Duo",
+          "content": "Bigger iPad layouts with two or three mods per row in landscape, and support for iPhone Duo."
+        },
+        {
+          "subTitle": "✅ Storage Page",
+          "content": "See how much space each mod uses."
+        },
+        {
+          "subTitle": "✅ More Mods",
+          "content": "New mods to explore."
+        },
+        {
+          "subTitle": "How to Update",
+          "content": "Open the App Store, search for Mel Mods and tap Update. Turn on automatic updates to always get the newest version. If a mod still gives you trouble, tap Contact Us in Settings and tell us its name. We read every message!"
         },
         {
           "subTitle": "Thank You",
